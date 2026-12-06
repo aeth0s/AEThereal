@@ -2,7 +2,7 @@
 
 AEThereal Client is an all-in-one, optimization-focused Roblox client built for Windows, bringing Lunar Client-inspired HUDs like Keystrokes into Roblox.
 
-Official Discord: [discord.gg/uQvDekn974](https://discord.gg)
+Official Discord: [discord.gg/uQvDekn974](discord.gg/uQvDekn974)
 
 <p align="center">
   <img src="logo.png" alt="AEThereal Client Logo" width="180">
