@@ -31,7 +31,7 @@ Choose an installation method for your operating system:
 All release files will be listed under **Assets** on the latest release page once published.
 
 > [!CAUTION]
-> Download AEThereal Client installers and executables only from the official repository, [aeth0s/AEThereal](https://github.com), or our official Discord server (discord.gg/uQvDekn974). Other download sources are not affiliated with the project and may pose a security risk.
+> Download AEThereal Client installers and executables only from the official repository, [aeth0s/AEThereal](https://github.com), or our official Discord server ([discord.gg/uQvDekn974])(discord.gg/uQvDekn974). Other download sources are not affiliated with the project and may pose a security risk.
 
 ## Platform Support
 
