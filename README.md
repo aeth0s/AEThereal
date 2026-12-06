@@ -5,7 +5,7 @@ AEThereal Client is an all-in-one, optimization-focused Roblox client built for 
 Official Discord: [discord.gg/uQvDekn974](https://discord.gg)
 
 <p align="center">
-  <img src="logo.png" alt="AEThereal Client Logo" width="200">
+  <img src="logo.png" alt="AEThereal Client Logo" width="180">
 </p>
 
 If you'd like to support our project, consider giving this repository a star!
@@ -16,6 +16,7 @@ If you'd like to support our project, consider giving this repository a star!
 [![Version](https://shields.io)](https://github.com)
 [![Stars](https://shields.io)](https://github.com)
 [![Discord](https://shields.io)](https://discord.gg)
+
 
 ## Download
 
