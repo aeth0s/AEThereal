@@ -9,13 +9,12 @@ Official Discord: [discord.gg/uQvDekn974](https://discord.gg)
 </p>
 
 If you'd like to support our project, consider giving this repository a star!
-[![License](https://img[DOT]shields[DOT]io/github/license/aeth0s/AEThereal?style=flat-square)](LICENSE)
-[![Downloads (Total)](https://img[DOT]shields[DOT]io/github/downloads/aeth0s/AEThereal/total?style=flat-square)](https://github[DOT]com/aeth0s/AEThereal/releases)
-[![Downloads (Latest)](https://img[DOT]shields[DOT]io/github/downloads/aeth0s/AEThereal/latest/total?style=flat-square)](https://github[DOT]com/aeth0s/AEThereal/releases/latest)
-[![Version](https://img[DOT]shields[DOT]io/github/v/release/aeth0s/AEThereal?style=flat-square&include_prereleases)](https://github[DOT]com/aeth0s/AEThereal/releases)
-[![Stars](https://img[DOT]shields[DOT]io/github/stars/aeth0s/AEThereal?style=flat-square)](https://github[DOT]com/aeth0s/AEThereal/stargazers)
-[![Discord](https://img[DOT]shields[DOT]io/badge/Discord-Join-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord[DOT]gg/uQvDekn974)
-
+[![License](https://shields.io)](LICENSE)
+[![Downloads (Total)](https://shields.io)](https://github.com)
+[![Downloads (Latest)](https://shields.io)](https://github.com)
+[![Version](https://shields.io)](https://github.com)
+[![Stars](https://shields.io)](https://github.com)
+[![Discord](https://shields.io)](https://discord.gg)
 
 
 ## Download
